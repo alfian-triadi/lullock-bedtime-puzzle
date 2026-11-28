@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="hud">
+  <h1>Lullock</h1>
+  <p id="line">a slow puzzle for switching off</p>
+  <p id="hint">drag the ring, or press &larr; &rarr; — turn gently, let each light find its home</p>
+  <div id="moons"><span></span><span></span><span></span><span></span><span></span></div>
+  <button id="begin" type="button">begin drifting</button>
+  <button id="again" type="button" hidden>drift again</button>
+</div>
+<button id="sound" type="button">sound on</button>
+<div id="veil"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

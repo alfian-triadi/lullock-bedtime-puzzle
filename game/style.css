@@ -1,0 +1,112 @@
+/* Lullock — a calm, low-contrast palette that stays readable as it darkens. */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #0a0d1d;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8e4d8;
+}
+
+#sky {
+  position: fixed;
+  inset: 0;
+  display: block;
+  touch-action: none;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 7vh;
+  pointer-events: none;
+  text-align: center;
+}
+
+#hud h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  font-size: clamp(30px, 5vw, 54px);
+  letter-spacing: 0.35em;
+  text-indent: 0.35em;
+  color: #e8e4d8;
+  text-shadow: 0 0 24px rgba(190, 205, 255, 0.35);
+}
+
+#line {
+  margin: 14px 0 0;
+  font-size: 17px;
+  color: #b9c0d8;
+}
+
+#hint {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: #8b93ad;
+}
+
+#moons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#moons span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #8b93ad;
+  background: transparent;
+  transition: background 1s ease, border-color 1s ease;
+}
+
+#moons span.lit {
+  background: #ffd9a0;
+  border-color: #ffd9a0;
+  box-shadow: 0 0 10px rgba(255, 217, 160, 0.8);
+}
+
+button {
+  pointer-events: auto;
+  background: transparent;
+  border: 1px solid rgba(232, 228, 216, 0.5);
+  color: #e8e4d8;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#begin,
+#again {
+  margin-top: 26px;
+}
+
+#sound {
+  position: fixed;
+  right: 20px;
+  bottom: 18px;
+  z-index: 3;
+  font-size: 13px;
+  padding: 6px 14px;
+}
+
+/* The night itself, laid over everything: it dims the whole scene, text included. */
+#veil {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  background: #04050c;
+  opacity: 0;
+  pointer-events: none;
+}
